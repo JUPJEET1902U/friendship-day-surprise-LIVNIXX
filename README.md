@@ -1,8 +1,8 @@
-# LIVNIXX Friendship Day Archive
+# Tanu Friendship Day Archive
 
-A static blue digital Friendship Day archive created for LIVNIXX by JUPJEET.
+A static blue digital Friendship Day archive created for Tanishka by JUPJEET.
 
-The site is friendship-only, respectful, playful and built as a private online archive. It does not include real Discord messages, Discord IDs, private server information or copied photo assets.
+The site is friendship-only, respectful, playful and built as a private online archive for Tanu. It uses Livnixx only as her Discord name and does not include real Discord messages, Discord IDs, private server information or copied photo assets.
 
 ## Run Locally
 
@@ -22,11 +22,7 @@ No build command is required.
 
 ## Deploy To Vercel
 
-Create a separate Vercel project for this repository:
-
-```text
-JUPJEET1902U/friendship-day-surprise-LIVNIXX
-```
+Create a separate Vercel project for this current repository.
 
 Use static settings:
 

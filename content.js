@@ -1,32 +1,33 @@
 const archiveData = {
   names: {
-    friend: "LIVNIXX",
+    realName: "Tanishka",
+    nickname: "Tanu",
+    discordName: "Livnixx",
     creator: "JUPJEET",
   },
 
   page: {
-    title: "Friendship Archive for LIVNIXX",
-    description: "A private digital Friendship Day archive made for LIVNIXX.",
+    title: "Friendship Archive for Tanu",
+    description: "A private digital Friendship Day archive made for Tanishka by JUPJEET.",
   },
 
   opening: {
     lines: [
-      "23 November 2025",
-      "A random Discord meeting...",
-      "That became a meaningful friendship.",
-      "This archive is for you, LIVNIXX.",
+      "Hey Tanu...",
+      "I made a little Friendship Day surprise for you.",
+      "This one is for Tanishka — also known as Livnixx on Discord.",
     ],
-    button: "Open the Friendship Archive",
+    button: "Open Your Surprise",
     skip: "Skip Intro",
     folderLabel: "FRIENDSHIP_ARCHIVE",
   },
 
   hero: {
-    title: "Happy Friendship Day, LIVNIXX!",
-    message: "From a random Discord meeting to one of the closest friendships I have made online.",
+    title: "Happy Friendship Day, Tanu!",
+    message: "From meeting Livnixx randomly on Discord to becoming one of my best friends. For Tanishka, the person behind the username.",
     scrollLabel: "Enter the Archive",
     badges: [
-      "Met on Discord",
+      "Met Livnixx on Discord",
       "Friends since 23 November 2025",
       "{{duration}} of friendship",
       "Still here after every fight",
@@ -36,11 +37,15 @@ const archiveData = {
 
   friendship: {
     startDate: "2025-11-23",
-    progressionTitle: "How It Started → How It's Going",
+    progressionTitle: "Livnixx on Discord → Best Friend",
     stages: [
       {
-        title: "Random Discord Stranger",
-        detail: "One normal online meeting, with no clue it would become this important.",
+        title: "Livnixx on Discord",
+        detail: "The first name I knew was a Discord username, before I knew the person behind it.",
+      },
+      {
+        title: "Random Stranger",
+        detail: "One normal online meeting, with no clue Tanishka would become this important as a friend.",
       },
       {
         title: "Friend",
@@ -55,22 +60,25 @@ const archiveData = {
         detail: "Through jokes, chaos, support and disagreements, the friendship became stronger.",
       },
       {
-        title: "Still Surviving Each Other",
+        title: "Tanu, Still Surviving All the Chaos",
         detail: "Not every chapter was smooth, but the connection is still active.",
       },
     ],
   },
 
   firstMeeting: {
-    title: "First Meeting Archive",
+    title: "The Day It All Started",
     date: "23 November 2025",
-    summary: "The day we first met on Discord.",
+    summary: "On 23 November 2025, I first met you as Livnixx on Discord. I had no idea that the person behind that username would become such a good friend.",
     fields: [
+      { label: "Real name", value: "Tanishka" },
+      { label: "Nickname", value: "Tanu" },
+      { label: "Discord name", value: "Livnixx" },
+      { label: "First met", value: "23 November 2025" },
       { label: "Platform", value: "Discord" },
-      { label: "Initial status", value: "Random strangers" },
-      { label: "Current status", value: "Best friends" },
+      { label: "Then", value: "Random strangers" },
+      { label: "Now", value: "Best friends" },
       { label: "Time connected", value: "{{durationDetailed}}" },
-      { label: "Archive status", value: "Still active" },
     ],
   },
 
@@ -80,7 +88,7 @@ const archiveData = {
       {
         time: "23 November 2025",
         title: "First Discord meeting",
-        detail: "The starting point of the archive.",
+        detail: "The starting point of the archive, back when I first knew Tanishka as Livnixx.",
       },
       {
         time: "Later",
@@ -115,7 +123,7 @@ const archiveData = {
       {
         time: "Today",
         title: "Friendship Day archive",
-        detail: "A digital place to say the friendship is appreciated.",
+        detail: "A digital place to tell Tanu that this friendship is appreciated.",
       },
     ],
   },
@@ -124,7 +132,7 @@ const archiveData = {
     title: "Our Discord Era",
     subtitle: "A gaming-chat style archive, without private messages or fake screenshots.",
     cards: [
-      { icon: "💬", title: "Random conversations", detail: "The kind that start with nothing and somehow continue." },
+      { icon: "💬", title: "Meeting Livnixx", detail: "The Discord username that started a friendship I did not expect." },
       { icon: "⌛", title: "Late replies", detail: "Proof that online friendships can survive questionable timing." },
       { icon: "⚡", title: "Inside jokes", detail: "Small moments that only make sense inside the archive." },
       { icon: "🛡", title: "Unnecessary arguments", detail: "Annoying at the time, but still part of the story." },
@@ -135,38 +143,38 @@ const archiveData = {
   },
 
   photos: {
-    title: "LIVNIXX Moments",
+    title: "Tanu's Moments",
     subtitle: "Photo slots are ready for real memories later.",
     items: [
       {
         enabled: false,
         src: "assets/photos/livnixx-photo1.jpg",
-        label: "LIVNIXX MEMORY 01",
+        label: "TANU MEMORY 01",
         caption: "Photo coming soon",
-        alt: "LIVNIXX memory photo 1",
+        alt: "Tanu memory photo 1",
         rotation: 0,
       },
       {
         enabled: false,
         src: "assets/photos/livnixx-photo2.jpg",
-        label: "LIVNIXX MEMORY 02",
+        label: "TANU MEMORY 02",
         caption: "Photo coming soon",
-        alt: "LIVNIXX memory photo 2",
+        alt: "Tanu memory photo 2",
         rotation: 0,
       },
       {
         enabled: false,
         src: "assets/photos/livnixx-photo3.jpg",
-        label: "LIVNIXX MEMORY 03",
+        label: "TANU MEMORY 03",
         caption: "Photo coming soon",
-        alt: "LIVNIXX memory photo 3",
+        alt: "Tanu memory photo 3",
         rotation: 0,
       },
     ],
   },
 
   appreciation: {
-    title: "Why You're a Great Friend",
+    title: "Why Tanu Is a Great Friend",
     subtitle: "Tap a card to open the saved note.",
     cards: [
       { icon: "🛡", title: "Stayed", text: "You stayed even when things became difficult." },
@@ -176,6 +184,7 @@ const archiveData = {
       { icon: "⚡", title: "Chaos", text: "Our friendship has survived more chaos than expected." },
       { icon: "📁", title: "Upgrade", text: "You became much more important than a random Discord friend." },
       { icon: "🎮", title: "Best friend", text: "You are one of the best friends I have made online." },
+      { icon: "📌", title: "From username to best friend", text: "You started as Livnixx, a random Discord username, but became Tanu, one of my best friends." },
     ],
   },
 
@@ -193,7 +202,7 @@ const archiveData = {
   },
 
   quiz: {
-    title: "LIVNIXX Friendship Quiz",
+    title: "Tanu's Friendship Quiz",
     subtitle: "One question at a time. No leaderboard, only archive status.",
     replayButton: "Replay Quiz",
     questions: [
@@ -204,20 +213,26 @@ const archiveData = {
         feedback: "Correct. The archive started on Discord.",
       },
       {
-        question: "When did we first meet?",
-        options: ["23 November 2025", "1 January 2026", "Later", "A random weekend"],
-        answer: "23 November 2025",
-        feedback: "Correct. That date starts the archive.",
+        question: "What name did I first know Tanishka by?",
+        options: ["Livnixx", "Tanu", "Tanishka", "A random bot"],
+        answer: "Livnixx",
+        feedback: "Correct. Livnixx was the Discord name I knew first.",
+      },
+      {
+        question: "What is her nickname?",
+        options: ["Tanu", "Livnixx", "Tanishka", "Archive Bot"],
+        answer: "Tanu",
+        feedback: "Correct. Tanu is the friendly nickname.",
       },
       {
         question: "How did the friendship develop?",
         options: [
-          "Stranger → Friend → Good Friend → Best Friend",
+          "Livnixx on Discord → Friend → Good Friend → Best Friend",
           "Stranger → Rival → Stranger",
           "Teammate → Ghosted → Deleted",
           "Random → Random forever",
         ],
-        answer: "Stranger → Friend → Good Friend → Best Friend",
+        answer: "Livnixx on Discord → Friend → Good Friend → Best Friend",
         feedback: "Correct. That upgrade path is official.",
       },
       {
@@ -226,25 +241,14 @@ const archiveData = {
         answer: "Fights, misunderstandings and chaos",
         feedback: "Correct. Somehow, still active.",
       },
-      {
-        question: "What is LIVNIXX officially certified as?",
-        options: [
-          "A chaos-surviving best friend",
-          "A deleted archive",
-          "A random bot",
-          "A forgotten username",
-        ],
-        answer: "A chaos-surviving best friend",
-        feedback: "Correct. Certification unlocked.",
-      },
     ],
     finalTitle: "Friendship Archive Completed",
     finalStatus: "Still friends after all the chaos.",
-    achievement: "Certified LIVNIXX Best-Friend Energy",
+    achievement: "Certified Tanu Best-Friend Energy",
   },
 
   capsules: {
-    title: "Messages Saved for LIVNIXX",
+    title: "Messages Saved for Tanu",
     items: [
       {
         title: "Open when you are annoyed with me",
@@ -262,22 +266,24 @@ const archiveData = {
   },
 
   mainMessage: {
-    title: "A Message Saved for LIVNIXX",
+    title: "A Message for Tanu",
     skipButton: "Skip Typing",
     replayButton: "Read Again",
-    text: `LIVNIXX,
+    text: `Tanu,
 
-When we first met on Discord, I did not know that a random conversation would turn into such an important friendship.
+When I first met you on Discord, I only knew you as Livnixx. I had no idea that a random username and conversation would eventually become such an important friendship.
 
-We have had good conversations, random moments, fights, misunderstandings and probably many situations where we both became annoyed.
+Over time, I got to know Tanishka — the actual person behind the username.
 
-But despite all of that, we are still friends.
+We have had random conversations, jokes, good moments, fights, misunderstandings and many situations where we probably both became annoyed.
 
-You started as someone I randomly met online, then became a friend, a good friend and eventually one of my best friends.
+But despite all of that, we are still here.
 
-I genuinely appreciate having you as a friend, and I hope this friendship continues for a long time.
+You went from being Livnixx, someone I randomly met on Discord, to Tanu, a friend, a good friend and eventually one of my best friends.
 
-Happy Friendship Day.
+I genuinely appreciate having you as a friend. This website is simply my way of saying that this friendship matters to me.
+
+Happy Friendship Day, Tanu.
 
 — JUPJEET`,
   },
@@ -296,12 +302,12 @@ Happy Friendship Day.
   },
 
   final: {
-    intro: "From 23 November 2025 to today...",
-    sequence: "We fought.\nWe disagreed.\nWe annoyed each other.\nBut we stayed.",
-    message: "Happy Friendship Day, LIVNIXX.\n\nThank you for going from\na random Discord person\nto one of my closest friends.",
+    intro: "One last archive note...",
+    sequence: "From meeting Livnixx on Discord...\nTo getting to know Tanishka...\nTo calling you Tanu...\nAnd somehow becoming best friends.",
+    message: "Happy Friendship Day, Tanu!\n\nThank you for going from a random Discord username to one of my closest friends.",
     badge: "CERTIFIED CHAOS-SURVIVING BEST FRIEND",
     replayButton: "Replay the Archive",
-    momentsButton: "View LIVNIXX Moments",
+    momentsButton: "View Tanu's Moments",
     messageButton: "Read the Message Again",
     quizButton: "Play the Friendship Quiz Again",
   },
@@ -317,8 +323,8 @@ Happy Friendship Day.
   },
 
   footer: {
-    line: "Friendship archive created for LIVNIXX by JUPJEET.",
-    note: "Discord strangers. Good friends. Still here.",
+    line: "Made as a Friendship Day surprise for Tanishka by JUPJEET.",
+    note: "First known as Livnixx. Now known as Tanu, one of my best friends.",
   },
 };
 
