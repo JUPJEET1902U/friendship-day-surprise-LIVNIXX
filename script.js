@@ -53,8 +53,8 @@
     document.title = data.page.title;
     document.querySelector('meta[name="description"]')?.setAttribute("content", data.page.description);
     setText("skip-intro", data.opening.skip);
-    setText("opening-folder-label", data.opening.folderLabel);
-    setText("open-archive", data.opening.button);
+    setText("opening-gift-label", data.opening.folderLabel);
+    setText("open-surprise", data.opening.button);
     setText("hero-title", data.hero.title);
     setText("hero-message", data.hero.message);
     setText("hero-scroll", data.hero.scrollLabel);
@@ -79,7 +79,7 @@
     setText("final-sequence", data.final.sequence);
     setText("final-message", data.final.message);
     setText("final-badge", data.final.badge);
-    setText("replay-archive", data.final.replayButton);
+    setText("replay-surprise", data.final.replayButton);
     setText("view-moments", data.final.momentsButton);
     setText("read-message-final", data.final.messageButton);
     setText("play-quiz-final", data.final.quizButton);
@@ -91,14 +91,14 @@
     setText("footer-line", data.footer.line);
     setText("footer-note", data.footer.note);
     setText("footer-year", new Date().getFullYear());
-    setText("lock-archive", data.privacy.lockButton);
+    setText("lock-note", data.privacy.lockButton);
   }
 
   function buildHeroBadges() {
     const wrapper = $("hero-badges");
     wrapper.innerHTML = "";
     data.hero.badges.forEach((badge) => {
-      const item = create("span", "archive-badge");
+      const item = create("span", "sticker-tag");
       item.textContent = template(badge);
       wrapper.appendChild(item);
     });
@@ -330,7 +330,7 @@
     const correct = option === current.answer;
     button.classList.add(correct ? "correct" : "incorrect");
     if (correct) quizScore += 1;
-    $("quiz-feedback").textContent = correct ? current.feedback : `Archive note: ${current.answer}`;
+    $("quiz-feedback").textContent = correct ? current.feedback : `Friendship note: ${current.answer}`;
     document.querySelectorAll(".quiz-option").forEach((optionButton) => {
       optionButton.disabled = true;
       if (optionButton.textContent === current.answer) optionButton.classList.add("correct");
@@ -351,7 +351,7 @@
   function revealMessage(instant = false) {
     messageTimers.forEach((timer) => clearTimeout(timer));
     messageTimers = [];
-    const target = $("terminal-message");
+    const target = $("letter-message");
     target.textContent = "";
     const text = data.mainMessage.text;
     if (instant || reduceMotion()) {
@@ -376,8 +376,8 @@
   function initOpening() {
     const opening = $("opening");
     const line = $("opening-line");
-    const folder = document.querySelector(".archive-folder");
-    const openButton = $("open-archive");
+    const folder = document.querySelector(".gift-card");
+    const openButton = $("open-surprise");
 
     const showReady = () => {
       folder.classList.add("ready");
@@ -413,7 +413,7 @@
       $("site").classList.remove("hidden");
       requestAnimationFrame(() => $("site").classList.add("visible"));
       revealMessage();
-      document.dispatchEvent(new CustomEvent("archive:entered"));
+      document.dispatchEvent(new CustomEvent("surprise:entered"));
       window.setTimeout(() => opening.setAttribute("aria-hidden", "true"), reduceMotion() ? 0 : 560);
     };
 
@@ -467,7 +467,7 @@
 
     $("melody-prompt-play").addEventListener("click", play);
     $("melody-prompt-skip").addEventListener("click", showPlayer);
-    document.addEventListener("archive:entered", () => {
+    document.addEventListener("surprise:entered", () => {
       if (player.dataset.available === "true") prompt.classList.remove("hidden");
     });
 
@@ -504,7 +504,7 @@
   }
 
   function initFinal() {
-    $("replay-archive").addEventListener("click", () => {
+    $("replay-surprise").addEventListener("click", () => {
       $("site").classList.add("hidden");
       $("site").classList.remove("visible");
       $("opening").classList.remove("fade-out");
@@ -525,10 +525,10 @@
     setText("privacy-description", data.privacy.description);
     setText("privacy-input-label", data.privacy.inputLabel);
     setText("privacy-submit", data.privacy.unlockButton);
-    setText("lock-archive", data.privacy.lockButton);
+    setText("lock-note", data.privacy.lockButton);
     $("privacy-gate").classList.remove("hidden");
     document.body.classList.add("privacy-active");
-    $("lock-archive").classList.remove("hidden");
+    $("lock-note").classList.remove("hidden");
     return true;
   }
 

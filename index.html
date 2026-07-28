@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Friendship Archive for Tanu</title>
-  <meta name="description" content="A private digital Friendship Day archive made for Tanishka by JUPJEET." />
+  <title>Friendship Day Surprise for Tanu</title>
+  <meta name="description" content="A cute blue Friendship Day surprise made for Tanishka by JUPJEET." />
   <meta name="robots" content="noindex" />
-  <meta name="theme-color" content="#06172d" />
+  <meta name="theme-color" content="#bfeeff" />
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -19,9 +19,9 @@
     <div class="particle-field"></div>
   </div>
 
-  <section class="privacy-gate hidden" id="privacy-gate" aria-label="Private archive access">
+  <section class="privacy-gate hidden" id="privacy-gate" aria-label="Private friendship note access">
     <form class="privacy-card glass" id="privacy-form">
-      <span class="system-chip">SECURE ARCHIVE</span>
+      <span class="system-chip">Private Note</span>
       <h1 id="privacy-title"></h1>
       <p id="privacy-description"></p>
       <label class="sr-only" id="privacy-input-label" for="privacy-input"></label>
@@ -34,17 +34,17 @@
     </form>
   </section>
 
-  <section class="opening" id="opening" aria-label="Cinematic archive opening">
+  <section class="opening" id="opening" aria-label="Friendship Day opening">
     <button class="skip-intro" id="skip-intro" type="button"></button>
     <div class="opening-panel">
       <div class="loading-rail" aria-hidden="true"><span></span></div>
       <p class="opening-line" id="opening-line" aria-live="polite"></p>
-      <div class="archive-folder" aria-hidden="true">
-        <span class="folder-tab"></span>
-        <span class="folder-body"></span>
-        <span class="folder-label" id="opening-folder-label"></span>
+      <div class="gift-card" aria-hidden="true">
+        <span class="gift-tab"></span>
+        <span class="gift-body"></span>
+        <span class="gift-label" id="opening-gift-label"></span>
       </div>
-      <button class="primary-button large hidden" id="open-archive" type="button"></button>
+      <button class="primary-button large hidden" id="open-surprise" type="button"></button>
     </div>
   </section>
 
@@ -52,17 +52,17 @@
     <section class="hero section" id="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="system-chip">PRIVATE FRIENDSHIP ARCHIVE</span>
+          <span class="system-chip">Friendship Day Gift</span>
           <h1 id="hero-title"></h1>
           <p id="hero-message"></p>
           <div class="badge-row" id="hero-badges"></div>
           <a class="scroll-link" id="hero-scroll" href="#progression"></a>
         </div>
-        <div class="hero-terminal glass" aria-hidden="true">
-          <div class="terminal-top"><span></span><span></span><span></span></div>
-          <p>archive.load("Tanu")</p>
-          <p class="terminal-accent">status: connected</p>
-          <p>friendship.path = online_to_best_friend</p>
+        <div class="hero-note glass" aria-hidden="true">
+          <div class="note-dots"><span></span><span></span><span></span></div>
+          <p class="note-accent">Still here after all the chaos.</p>
+          <p>Started with Livnixx on Discord</p>
+          <p>Now it is a Friendship Day surprise for Tanu</p>
         </div>
       </div>
     </section>
@@ -172,7 +172,7 @@
           <span class="section-code">10</span>
           <h2 id="message-title"></h2>
         </header>
-        <pre class="terminal-message" id="terminal-message" aria-live="polite"></pre>
+        <pre class="letter-message" id="letter-message" aria-live="polite"></pre>
         <div class="message-actions">
           <button class="secondary-button" id="skip-message" type="button"></button>
           <button class="ghost-button" id="replay-message" type="button"></button>
@@ -183,12 +183,12 @@
     <section class="section final-section reveal-zone" id="final">
       <div class="container final-card glass">
         <p class="final-intro" id="final-intro"></p>
-        <div class="archive-beam" aria-hidden="true"></div>
+        <div class="ribbon-beam" aria-hidden="true"></div>
         <pre class="final-sequence" id="final-sequence"></pre>
         <p class="final-message" id="final-message"></p>
         <span class="final-badge" id="final-badge"></span>
         <div class="final-actions">
-          <button class="primary-button" id="replay-archive" type="button"></button>
+          <button class="primary-button" id="replay-surprise" type="button"></button>
           <button class="secondary-button" id="view-moments" type="button"></button>
           <button class="ghost-button" id="read-message-final" type="button"></button>
           <button class="ghost-button" id="play-quiz-final" type="button"></button>
@@ -199,7 +199,7 @@
     <footer class="footer">
       <p id="footer-line"></p>
       <small><span id="footer-note"></span> <span id="footer-year"></span></small>
-      <button class="footer-lock hidden" id="lock-archive" type="button"></button>
+      <button class="footer-lock hidden" id="lock-note" type="button"></button>
     </footer>
   </main>
 

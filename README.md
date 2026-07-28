@@ -1,8 +1,8 @@
-# Tanu Friendship Day Archive
+# Tanu Friendship Day Surprise
 
-A static blue digital Friendship Day archive created for Tanishka by JUPJEET.
+A static blue digital Friendship Day surprise created for Tanishka by JUPJEET.
 
-The site is friendship-only, respectful, playful and built as a private online archive for Tanu. It uses Livnixx only as her Discord name and does not include real Discord messages, Discord IDs, private server information or copied photo assets.
+The site is friendship-only, respectful, playful and built as a private online surprise for Tanu. It uses Livnixx only as her Discord name and does not include real Discord messages, Discord IDs, private server information or copied photo assets.
 
 ## Run Locally
 

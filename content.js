@@ -7,8 +7,8 @@ const archiveData = {
   },
 
   page: {
-    title: "Friendship Archive for Tanu",
-    description: "A private digital Friendship Day archive made for Tanishka by JUPJEET.",
+    title: "Friendship Day Surprise for Tanu",
+    description: "A cute blue Friendship Day surprise made for Tanishka by JUPJEET.",
   },
 
   opening: {
@@ -19,13 +19,13 @@ const archiveData = {
     ],
     button: "Open Your Surprise",
     skip: "Skip Intro",
-    folderLabel: "FRIENDSHIP_ARCHIVE",
+    folderLabel: "For Tanu",
   },
 
   hero: {
     title: "Happy Friendship Day, Tanu!",
     message: "From meeting Livnixx randomly on Discord to becoming one of my best friends. For Tanishka, the person behind the username.",
-    scrollLabel: "Enter the Archive",
+    scrollLabel: "Follow the Friendship Trail",
     badges: [
       "Met Livnixx on Discord",
       "Friends since 23 November 2025",
@@ -37,7 +37,7 @@ const archiveData = {
 
   friendship: {
     startDate: "2025-11-23",
-    progressionTitle: "Livnixx on Discord → Best Friend",
+    progressionTitle: "From Strangers to Best Friends",
     stages: [
       {
         title: "Livnixx on Discord",
@@ -49,7 +49,7 @@ const archiveData = {
       },
       {
         title: "Friend",
-        detail: "Messages became easier, conversations became more regular, and the archive started filling up.",
+        detail: "Messages became easier, conversations became more regular, and the friendship notes started filling up.",
       },
       {
         title: "Good Friend",
@@ -83,12 +83,12 @@ const archiveData = {
   },
 
   timeline: {
-    title: "Friendship Timeline",
+    title: "Our Friendship Story",
     events: [
       {
         time: "23 November 2025",
         title: "First Discord meeting",
-        detail: "The starting point of the archive, back when I first knew Tanishka as Livnixx.",
+        detail: "The starting point of the friendship story, back when I first knew Tanishka as Livnixx.",
       },
       {
         time: "Later",
@@ -103,7 +103,7 @@ const archiveData = {
       {
         time: "Along the way",
         title: "Random chats and jokes",
-        detail: "The archive collected plenty of chaos, jokes and unexpected moments.",
+        detail: "The friendship collected plenty of chaos, jokes and unexpected moments.",
       },
       {
         time: "Along the way",
@@ -122,29 +122,29 @@ const archiveData = {
       },
       {
         time: "Today",
-        title: "Friendship Day archive",
+        title: "Friendship Day surprise",
         detail: "A digital place to tell Tanu that this friendship is appreciated.",
       },
     ],
   },
 
   discordEra: {
-    title: "Our Discord Era",
-    subtitle: "A gaming-chat style archive, without private messages or fake screenshots.",
+    title: "Where the Chaos Started",
+    subtitle: "A warm little corner for the Discord beginning, without private messages or fake screenshots.",
     cards: [
       { icon: "💬", title: "Meeting Livnixx", detail: "The Discord username that started a friendship I did not expect." },
       { icon: "⌛", title: "Late replies", detail: "Proof that online friendships can survive questionable timing." },
-      { icon: "⚡", title: "Inside jokes", detail: "Small moments that only make sense inside the archive." },
+      { icon: "⚡", title: "Inside jokes", detail: "Small moments that only make sense inside the friendship." },
       { icon: "🛡", title: "Unnecessary arguments", detail: "Annoying at the time, but still part of the story." },
       { icon: "⭐", title: "Unexpected support", detail: "The kind of support that makes a friendship feel real." },
       { icon: "🎮", title: "Online chaos", detail: "Gaming energy, random topics and digital noise." },
-      { icon: "🔵", title: "Still somehow friends", detail: "The most accurate archive status." },
+      { icon: "🔵", title: "Still somehow friends", detail: "The most accurate friendship status." },
     ],
   },
 
   photos: {
     title: "Tanu's Moments",
-    subtitle: "Photo slots are ready for real memories later.",
+    subtitle: "A little blue photo wall, ready for real memories later.",
     items: [
       {
         enabled: false,
@@ -203,14 +203,14 @@ const archiveData = {
 
   quiz: {
     title: "Tanu's Friendship Quiz",
-    subtitle: "One question at a time. No leaderboard, only archive status.",
+    subtitle: "One question at a time. No leaderboard, only friendship fun.",
     replayButton: "Replay Quiz",
     questions: [
       {
         question: "Where did we first meet?",
         options: ["Discord", "A game lobby", "A school group", "A random website"],
         answer: "Discord",
-        feedback: "Correct. The archive started on Discord.",
+        feedback: "Correct. The surprise story started on Discord.",
       },
       {
         question: "What name did I first know Tanishka by?",
@@ -220,7 +220,7 @@ const archiveData = {
       },
       {
         question: "What is her nickname?",
-        options: ["Tanu", "Livnixx", "Tanishka", "Archive Bot"],
+        options: ["Tanu", "Livnixx", "Tanishka", "Memory Card"],
         answer: "Tanu",
         feedback: "Correct. Tanu is the friendly nickname.",
       },
@@ -242,13 +242,13 @@ const archiveData = {
         feedback: "Correct. Somehow, still active.",
       },
     ],
-    finalTitle: "Friendship Archive Completed",
+    finalTitle: "Friendship Quiz Completed",
     finalStatus: "Still friends after all the chaos.",
     achievement: "Certified Tanu Best-Friend Energy",
   },
 
   capsules: {
-    title: "Messages Saved for Tanu",
+    title: "Little Messages for Tanu",
     items: [
       {
         title: "Open when you are annoyed with me",
@@ -290,9 +290,9 @@ Happy Friendship Day, Tanu.
 
   melody: {
     enabled: true,
-    title: "Calm Archive Melody",
+    title: "A Little Blue Melody",
     src: "assets/music/friendship-melody.mp3",
-    prompt: "Play a calm melody while exploring?",
+    prompt: "Play a little melody while exploring?",
     playPrompt: "Play Melody",
     skipPrompt: "Not Now",
     playLabel: "Play melody",
@@ -302,11 +302,11 @@ Happy Friendship Day, Tanu.
   },
 
   final: {
-    intro: "One last archive note...",
+    intro: "One last little note...",
     sequence: "From meeting Livnixx on Discord...\nTo getting to know Tanishka...\nTo calling you Tanu...\nAnd somehow becoming best friends.",
     message: "Happy Friendship Day, Tanu!\n\nThank you for going from a random Discord username to one of my closest friends.",
     badge: "CERTIFIED CHAOS-SURVIVING BEST FRIEND",
-    replayButton: "Replay the Archive",
+    replayButton: "Replay the Surprise",
     momentsButton: "View Tanu's Moments",
     messageButton: "Read the Message Again",
     quizButton: "Play the Friendship Quiz Again",
@@ -314,17 +314,17 @@ Happy Friendship Day, Tanu.
 
   privacy: {
     enabled: false,
-    title: "Private Friendship Archive",
+    title: "Private Friendship Note",
     description: "Enter the access code to continue.",
-    inputLabel: "Archive access code",
-    unlockButton: "Unlock Archive",
+    inputLabel: "Friendship access code",
+    unlockButton: "Open Note",
     incorrectMessage: "That access code is not correct.",
-    lockButton: "Lock Archive",
+    lockButton: "Lock Note",
   },
 
   footer: {
     line: "Made as a Friendship Day surprise for Tanishka by JUPJEET.",
-    note: "First known as Livnixx. Now known as Tanu, one of my best friends.",
+    note: "From Livnixx on Discord to Tanu, one of my best friends.",
   },
 };
 
