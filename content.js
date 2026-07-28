@@ -1,0 +1,325 @@
+const archiveData = {
+  names: {
+    friend: "LIVNIXX",
+    creator: "JUPJEET",
+  },
+
+  page: {
+    title: "Friendship Archive for LIVNIXX",
+    description: "A private digital Friendship Day archive made for LIVNIXX.",
+  },
+
+  opening: {
+    lines: [
+      "23 November 2025",
+      "A random Discord meeting...",
+      "That became a meaningful friendship.",
+      "This archive is for you, LIVNIXX.",
+    ],
+    button: "Open the Friendship Archive",
+    skip: "Skip Intro",
+    folderLabel: "FRIENDSHIP_ARCHIVE",
+  },
+
+  hero: {
+    title: "Happy Friendship Day, LIVNIXX!",
+    message: "From a random Discord meeting to one of the closest friendships I have made online.",
+    scrollLabel: "Enter the Archive",
+    badges: [
+      "Met on Discord",
+      "Friends since 23 November 2025",
+      "{{duration}} of friendship",
+      "Still here after every fight",
+      "Certified chaos teammate",
+    ],
+  },
+
+  friendship: {
+    startDate: "2025-11-23",
+    progressionTitle: "How It Started → How It's Going",
+    stages: [
+      {
+        title: "Random Discord Stranger",
+        detail: "One normal online meeting, with no clue it would become this important.",
+      },
+      {
+        title: "Friend",
+        detail: "Messages became easier, conversations became more regular, and the archive started filling up.",
+      },
+      {
+        title: "Good Friend",
+        detail: "Somehow, the random Discord person became someone genuinely worth talking to.",
+      },
+      {
+        title: "Best Friend",
+        detail: "Through jokes, chaos, support and disagreements, the friendship became stronger.",
+      },
+      {
+        title: "Still Surviving Each Other",
+        detail: "Not every chapter was smooth, but the connection is still active.",
+      },
+    ],
+  },
+
+  firstMeeting: {
+    title: "First Meeting Archive",
+    date: "23 November 2025",
+    summary: "The day we first met on Discord.",
+    fields: [
+      { label: "Platform", value: "Discord" },
+      { label: "Initial status", value: "Random strangers" },
+      { label: "Current status", value: "Best friends" },
+      { label: "Time connected", value: "{{durationDetailed}}" },
+      { label: "Archive status", value: "Still active" },
+    ],
+  },
+
+  timeline: {
+    title: "Friendship Timeline",
+    events: [
+      {
+        time: "23 November 2025",
+        title: "First Discord meeting",
+        detail: "The starting point of the archive.",
+      },
+      {
+        time: "Later",
+        title: "First proper conversations",
+        detail: "The random messages slowly became actual conversations.",
+      },
+      {
+        time: "After some time",
+        title: "Becoming regular friends",
+        detail: "Talking became familiar instead of random.",
+      },
+      {
+        time: "Along the way",
+        title: "Random chats and jokes",
+        detail: "The archive collected plenty of chaos, jokes and unexpected moments.",
+      },
+      {
+        time: "Along the way",
+        title: "Arguments and misunderstandings",
+        detail: "Not every page was easy, but every chapter still mattered.",
+      },
+      {
+        time: "After that",
+        title: "Fixing things again",
+        detail: "Somehow, things got repaired instead of deleted.",
+      },
+      {
+        time: "Eventually",
+        title: "Becoming closer friends",
+        detail: "The friendship became more important than expected.",
+      },
+      {
+        time: "Today",
+        title: "Friendship Day archive",
+        detail: "A digital place to say the friendship is appreciated.",
+      },
+    ],
+  },
+
+  discordEra: {
+    title: "Our Discord Era",
+    subtitle: "A gaming-chat style archive, without private messages or fake screenshots.",
+    cards: [
+      { icon: "💬", title: "Random conversations", detail: "The kind that start with nothing and somehow continue." },
+      { icon: "⌛", title: "Late replies", detail: "Proof that online friendships can survive questionable timing." },
+      { icon: "⚡", title: "Inside jokes", detail: "Small moments that only make sense inside the archive." },
+      { icon: "🛡", title: "Unnecessary arguments", detail: "Annoying at the time, but still part of the story." },
+      { icon: "⭐", title: "Unexpected support", detail: "The kind of support that makes a friendship feel real." },
+      { icon: "🎮", title: "Online chaos", detail: "Gaming energy, random topics and digital noise." },
+      { icon: "🔵", title: "Still somehow friends", detail: "The most accurate archive status." },
+    ],
+  },
+
+  photos: {
+    title: "LIVNIXX Moments",
+    subtitle: "Photo slots are ready for real memories later.",
+    items: [
+      {
+        enabled: false,
+        src: "assets/photos/livnixx-photo1.jpg",
+        label: "LIVNIXX MEMORY 01",
+        caption: "Photo coming soon",
+        alt: "LIVNIXX memory photo 1",
+        rotation: 0,
+      },
+      {
+        enabled: false,
+        src: "assets/photos/livnixx-photo2.jpg",
+        label: "LIVNIXX MEMORY 02",
+        caption: "Photo coming soon",
+        alt: "LIVNIXX memory photo 2",
+        rotation: 0,
+      },
+      {
+        enabled: false,
+        src: "assets/photos/livnixx-photo3.jpg",
+        label: "LIVNIXX MEMORY 03",
+        caption: "Photo coming soon",
+        alt: "LIVNIXX memory photo 3",
+        rotation: 0,
+      },
+    ],
+  },
+
+  appreciation: {
+    title: "Why You're a Great Friend",
+    subtitle: "Tap a card to open the saved note.",
+    cards: [
+      { icon: "🛡", title: "Stayed", text: "You stayed even when things became difficult." },
+      { icon: "💬", title: "Talks", text: "You make random conversations more entertaining." },
+      { icon: "⭐", title: "Trust", text: "You are someone I can genuinely talk to." },
+      { icon: "🔧", title: "Repair", text: "We have argued, but we still found our way back." },
+      { icon: "⚡", title: "Chaos", text: "Our friendship has survived more chaos than expected." },
+      { icon: "📁", title: "Upgrade", text: "You became much more important than a random Discord friend." },
+      { icon: "🎮", title: "Best friend", text: "You are one of the best friends I have made online." },
+    ],
+  },
+
+  difficult: {
+    title: "Not Every Chapter Was Easy",
+    lines: [
+      "We have had fights.",
+      "We have misunderstood each other.",
+      "We have probably annoyed each other many times.",
+      "But after everything,",
+      "we are still here.",
+      "And that is one of the reasons",
+      "this friendship matters to me.",
+    ],
+  },
+
+  quiz: {
+    title: "LIVNIXX Friendship Quiz",
+    subtitle: "One question at a time. No leaderboard, only archive status.",
+    replayButton: "Replay Quiz",
+    questions: [
+      {
+        question: "Where did we first meet?",
+        options: ["Discord", "A game lobby", "A school group", "A random website"],
+        answer: "Discord",
+        feedback: "Correct. The archive started on Discord.",
+      },
+      {
+        question: "When did we first meet?",
+        options: ["23 November 2025", "1 January 2026", "Later", "A random weekend"],
+        answer: "23 November 2025",
+        feedback: "Correct. That date starts the archive.",
+      },
+      {
+        question: "How did the friendship develop?",
+        options: [
+          "Stranger → Friend → Good Friend → Best Friend",
+          "Stranger → Rival → Stranger",
+          "Teammate → Ghosted → Deleted",
+          "Random → Random forever",
+        ],
+        answer: "Stranger → Friend → Good Friend → Best Friend",
+        feedback: "Correct. That upgrade path is official.",
+      },
+      {
+        question: "What has the friendship survived?",
+        options: ["Fights, misunderstandings and chaos", "Perfect silence", "Nothing at all", "A scoreboard"],
+        answer: "Fights, misunderstandings and chaos",
+        feedback: "Correct. Somehow, still active.",
+      },
+      {
+        question: "What is LIVNIXX officially certified as?",
+        options: [
+          "A chaos-surviving best friend",
+          "A deleted archive",
+          "A random bot",
+          "A forgotten username",
+        ],
+        answer: "A chaos-surviving best friend",
+        feedback: "Correct. Certification unlocked.",
+      },
+    ],
+    finalTitle: "Friendship Archive Completed",
+    finalStatus: "Still friends after all the chaos.",
+    achievement: "Certified LIVNIXX Best-Friend Energy",
+  },
+
+  capsules: {
+    title: "Messages Saved for LIVNIXX",
+    items: [
+      {
+        title: "Open when you are annoyed with me",
+        message: "We may annoy each other sometimes, but that does not erase the good parts of our friendship. Take your time, then remember that we have solved things before.",
+      },
+      {
+        title: "Open when you think our friendship does not matter",
+        message: "It matters more than a random online friendship. We have stayed connected through conversations, arguments, silence and chaos.",
+      },
+      {
+        title: "Open when you need a reminder that you are appreciated",
+        message: "You are genuinely appreciated as a friend. Your presence, support, personality and random conversations have made this friendship memorable.",
+      },
+    ],
+  },
+
+  mainMessage: {
+    title: "A Message Saved for LIVNIXX",
+    skipButton: "Skip Typing",
+    replayButton: "Read Again",
+    text: `LIVNIXX,
+
+When we first met on Discord, I did not know that a random conversation would turn into such an important friendship.
+
+We have had good conversations, random moments, fights, misunderstandings and probably many situations where we both became annoyed.
+
+But despite all of that, we are still friends.
+
+You started as someone I randomly met online, then became a friend, a good friend and eventually one of my best friends.
+
+I genuinely appreciate having you as a friend, and I hope this friendship continues for a long time.
+
+Happy Friendship Day.
+
+— JUPJEET`,
+  },
+
+  melody: {
+    enabled: true,
+    title: "Calm Archive Melody",
+    src: "assets/music/friendship-melody.mp3",
+    prompt: "Play a calm melody while exploring?",
+    playPrompt: "Play Melody",
+    skipPrompt: "Not Now",
+    playLabel: "Play melody",
+    pauseLabel: "Pause melody",
+    muteLabel: "Mute melody",
+    unmuteLabel: "Unmute melody",
+  },
+
+  final: {
+    intro: "From 23 November 2025 to today...",
+    sequence: "We fought.\nWe disagreed.\nWe annoyed each other.\nBut we stayed.",
+    message: "Happy Friendship Day, LIVNIXX.\n\nThank you for going from\na random Discord person\nto one of my closest friends.",
+    badge: "CERTIFIED CHAOS-SURVIVING BEST FRIEND",
+    replayButton: "Replay the Archive",
+    momentsButton: "View LIVNIXX Moments",
+    messageButton: "Read the Message Again",
+    quizButton: "Play the Friendship Quiz Again",
+  },
+
+  privacy: {
+    enabled: false,
+    title: "Private Friendship Archive",
+    description: "Enter the access code to continue.",
+    inputLabel: "Archive access code",
+    unlockButton: "Unlock Archive",
+    incorrectMessage: "That access code is not correct.",
+    lockButton: "Lock Archive",
+  },
+
+  footer: {
+    line: "Friendship archive created for LIVNIXX by JUPJEET.",
+    note: "Discord strangers. Good friends. Still here.",
+  },
+};
+
+window.archiveData = archiveData;

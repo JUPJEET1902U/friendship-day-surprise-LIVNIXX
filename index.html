@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Friendship Archive for LIVNIXX</title>
+  <meta name="description" content="A private digital Friendship Day archive made for LIVNIXX." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#06172d" />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="grid-layer"></div>
+    <div class="scan-line"></div>
+    <div class="blue-orb orb-a"></div>
+    <div class="blue-orb orb-b"></div>
+    <div class="particle-field"></div>
+  </div>
+
+  <section class="privacy-gate hidden" id="privacy-gate" aria-label="Private archive access">
+    <form class="privacy-card glass" id="privacy-form">
+      <span class="system-chip">SECURE ARCHIVE</span>
+      <h1 id="privacy-title"></h1>
+      <p id="privacy-description"></p>
+      <label class="sr-only" id="privacy-input-label" for="privacy-input"></label>
+      <div class="access-field">
+        <input id="privacy-input" type="password" autocomplete="off" />
+        <button class="mini-button" id="privacy-toggle" type="button">Show</button>
+      </div>
+      <button class="primary-button" id="privacy-submit" type="submit"></button>
+      <p class="privacy-feedback" id="privacy-feedback" aria-live="assertive"></p>
+    </form>
+  </section>
+
+  <section class="opening" id="opening" aria-label="Cinematic archive opening">
+    <button class="skip-intro" id="skip-intro" type="button"></button>
+    <div class="opening-panel">
+      <div class="loading-rail" aria-hidden="true"><span></span></div>
+      <p class="opening-line" id="opening-line" aria-live="polite"></p>
+      <div class="archive-folder" aria-hidden="true">
+        <span class="folder-tab"></span>
+        <span class="folder-body"></span>
+        <span class="folder-label" id="opening-folder-label"></span>
+      </div>
+      <button class="primary-button large hidden" id="open-archive" type="button"></button>
+    </div>
+  </section>
+
+  <main class="site hidden" id="site">
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="system-chip">PRIVATE FRIENDSHIP ARCHIVE</span>
+          <h1 id="hero-title"></h1>
+          <p id="hero-message"></p>
+          <div class="badge-row" id="hero-badges"></div>
+          <a class="scroll-link" id="hero-scroll" href="#progression"></a>
+        </div>
+        <div class="hero-terminal glass" aria-hidden="true">
+          <div class="terminal-top"><span></span><span></span><span></span></div>
+          <p>archive.load("LIVNIXX")</p>
+          <p class="terminal-accent">status: connected</p>
+          <p>friendship.path = online_to_best_friend</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="progression">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">01</span>
+          <h2 id="progression-title"></h2>
+        </header>
+        <div class="progression-list" id="progression-list"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="first-meeting">
+      <div class="container event-grid">
+        <div>
+          <span class="section-code">02</span>
+          <h2 id="meeting-title"></h2>
+          <p class="section-copy" id="meeting-summary"></p>
+        </div>
+        <div class="event-record glass" id="meeting-record"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="timeline">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">03</span>
+          <h2 id="timeline-title"></h2>
+        </header>
+        <div class="timeline" id="timeline-list"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="discord-era">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">04</span>
+          <h2 id="discord-title"></h2>
+          <p id="discord-subtitle"></p>
+        </header>
+        <div class="discord-grid" id="discord-cards"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="moments">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">05</span>
+          <h2 id="photos-title"></h2>
+          <p id="photos-subtitle"></p>
+        </header>
+        <div class="photo-grid" id="photo-grid"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="appreciation">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">06</span>
+          <h2 id="appreciation-title"></h2>
+          <p id="appreciation-subtitle"></p>
+        </header>
+        <div class="appreciation-grid" id="appreciation-grid" role="list"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone difficult-zone" id="difficult">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">07</span>
+          <h2 id="difficult-title"></h2>
+        </header>
+        <div class="reconnect glass">
+          <div class="broken-line" aria-hidden="true"><span></span></div>
+          <div class="difficult-lines" id="difficult-lines"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="quiz">
+      <div class="container quiz-shell glass">
+        <header class="section-header">
+          <span class="section-code">08</span>
+          <h2 id="quiz-title"></h2>
+          <p id="quiz-subtitle"></p>
+        </header>
+        <div class="quiz-progress" id="quiz-progress"></div>
+        <div id="quiz-area" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="capsules">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-code">09</span>
+          <h2 id="capsules-title"></h2>
+        </header>
+        <div class="capsule-grid" id="capsule-grid"></div>
+      </div>
+    </section>
+
+    <section class="section reveal-zone" id="message">
+      <div class="container message-shell glass">
+        <header class="section-header">
+          <span class="section-code">10</span>
+          <h2 id="message-title"></h2>
+        </header>
+        <pre class="terminal-message" id="terminal-message" aria-live="polite"></pre>
+        <div class="message-actions">
+          <button class="secondary-button" id="skip-message" type="button"></button>
+          <button class="ghost-button" id="replay-message" type="button"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-section reveal-zone" id="final">
+      <div class="container final-card glass">
+        <p class="final-intro" id="final-intro"></p>
+        <div class="archive-beam" aria-hidden="true"></div>
+        <pre class="final-sequence" id="final-sequence"></pre>
+        <p class="final-message" id="final-message"></p>
+        <span class="final-badge" id="final-badge"></span>
+        <div class="final-actions">
+          <button class="primary-button" id="replay-archive" type="button"></button>
+          <button class="secondary-button" id="view-moments" type="button"></button>
+          <button class="ghost-button" id="read-message-final" type="button"></button>
+          <button class="ghost-button" id="play-quiz-final" type="button"></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p id="footer-line"></p>
+      <small><span id="footer-note"></span> <span id="footer-year"></span></small>
+      <button class="footer-lock hidden" id="lock-archive" type="button"></button>
+    </footer>
+  </main>
+
+  <div class="melody-prompt hidden" id="melody-prompt" role="dialog" aria-label="Optional melody">
+    <p id="melody-prompt-text"></p>
+    <div>
+      <button class="primary-button" id="melody-prompt-play" type="button"></button>
+      <button class="ghost-button" id="melody-prompt-skip" type="button"></button>
+    </div>
+  </div>
+
+  <div class="melody-player hidden" id="melody-player" aria-label="Melody player">
+    <button class="wave-button" id="melody-toggle" type="button">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <span id="melody-title"></span>
+    <label class="volume-control">
+      <span class="sr-only">Volume</span>
+      <input id="melody-volume" type="range" min="0" max="1" step="0.05" value="0.3" />
+    </label>
+    <button class="mini-button" id="melody-mute" type="button"></button>
+  </div>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <div class="lightbox-panel">
+      <img id="lightbox-image" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <div class="spark-layer" id="spark-layer" aria-hidden="true"></div>
+  <audio id="audio" preload="metadata"></audio>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
